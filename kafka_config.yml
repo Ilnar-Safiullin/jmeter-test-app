@@ -1,0 +1,7 @@
+rules:
+  - pattern: kafka.server<type=BrokerTopicMetrics, name=MessagesInPerSec><>(Count|OneMinuteRate)
+    name: kafka_server_brokertopicmetrics_messagesin_total
+    help: Total number of incoming messages
+  - pattern: kafka.network<type=RequestMetrics, name=Produce-TotalTimeMs, request=Produce><>(Count|OneMinuteRate)
+    name: kafka_network_requestmetrics_total
+    help: Total produce requests
